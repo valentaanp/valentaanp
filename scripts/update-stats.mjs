@@ -98,6 +98,7 @@ function drawSvg(s, theme) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 220" width="${width}" height="220" role="img" aria-label="${altText(s)}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <text x="-2" y="50" font-size="56" font-weight="600" letter-spacing="-2" fill="${theme.strong}">${s.weekendPct}%</text>
   <text x="0" y="78" font-size="14" fill="${theme.muted}">of my work on GitHub happens on weekends</text>
+  <text x="472" y="78" font-size="13" text-anchor="end" fill="${theme.muted}">last 30 days</text>
   ${bars}
   ${facts}
 </svg>
